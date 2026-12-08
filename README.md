@@ -1,6 +1,6 @@
 ![ATLYSS](./assets/hero.svg)
 
-### [**📦 View ATLYSS (v2.3.5) Installation & Checksums (`https://aridland.numaktech.com/r/atlyss-mod`)**](https://aridland.numaktech.com/r/atlyss-mod)
+### [**📦 View ATLYSS (v2.3.5) Installation & Checksums (`https://theabctribe.com/r/atlyss-mod`)**](https://theabctribe.com/r/atlyss-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
