@@ -1,6 +1,6 @@
 ![ATLYSS](./assets/hero.svg)
 
-### [**📦 View ATLYSS (v2.3.5) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View ATLYSS (v2.3.5) Installation & Checksums (`https://aridland.numaktech.com/r/atlyss-mod`)**](https://aridland.numaktech.com/r/atlyss-mod)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -91,3 +91,8 @@ atlyss-mod/
 ## Category Tags & Keywords
 
 `atlyss` · `atlyss mod` · `atlyss v2.3.5` · `atlyss windows 11` · `atlyss x64` · `atlyss download` · `atlyss github` · `atlyss 2026` · `atlyss portable` · `atlyss setup` · `atlyss config` · `atlyss release`
+
+
+---
+### Search Queries & Indexed Tags
+`atlyss cheat` · `atlyss cheats` · `atlyss trainer` · `atlyss hack` · `atlyss esp` · `atlyss aimbot` · `atlyss wallhack` · `atlyss mod menu` · `atlyss mod` · `atlyss script` · `atlyss free download` · `atlyss 2026`
